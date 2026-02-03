@@ -1,0 +1,29 @@
+{
+  "saldo": "152950000.00",
+  "transaksi": [
+    {
+      "tipe": "pemasukan",
+      "jumlah": "100000000",
+      "waktu": "2026-02-03T06:09:11.247855",
+      "deskripsi": "gaji"
+    },
+    {
+      "tipe": "pemasukan",
+      "jumlah": "8000000",
+      "waktu": "2026-02-03T06:13:41.478102",
+      "deskripsi": "thr"
+    },
+    {
+      "tipe": "pemasukan",
+      "jumlah": "45000000",
+      "waktu": "2026-02-03T06:15:20.847945",
+      "deskripsi": ""
+    },
+    {
+      "tipe": "pengeluaran",
+      "jumlah": "50000",
+      "waktu": "2026-02-03T06:22:04.624398",
+      "deskripsi": "makan enak"
+    }
+  ]
+}
